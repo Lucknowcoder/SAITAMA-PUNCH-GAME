@@ -1,0 +1,35 @@
+name = input("enter character name").lower().strip()
+if name=="goku": 
+    print (" 3 serious punch goku mazaak nhi hai")
+elif name== "naruto":
+     print("saitama ka ek mukka kafi hai")
+elif name== "luffy":
+    print ("gear 5 me 2 serious punch lagenge but usse pehle ki forms only 1 normal punch")
+elif name== "beerus":
+    print("takkar de paayega saitama but beerus jeetega")
+elif name=="meruem":
+    print("king of ants ke liye serious punch lagega")
+elif name== "itachi":
+    print("itachi is god of genjutsu but 1 normal punch me khatm")
+elif name== "vegeta":
+    print("3 normal punches")
+elif name=="sanji":
+    print("sanji ke liye 1normal  punch")
+elif name=="zoro":
+    print("three sword style ke saath bhi 1 normal punch")
+elif name=="pain":
+    print("1 normal punch ")
+elif name== "nami":
+    print("saitama montagem apollo pe dance krega nami dar jaayegi")
+elif name=="imu":
+    print("1 serious punch lagenge")
+elif name== "zenitsu":  
+    print("1 normal punch")
+elif name=="danzo":
+    print("1 normal punch me kaam ho jaayega")
+elif name=="yoricchi":
+    print("1 normal punch")
+elif name=="shanks":
+    print(" 1 normal punch")
+else:
+    print("character is not on the list")
